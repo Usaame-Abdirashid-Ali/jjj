@@ -66,3 +66,5 @@ Additionally, make sure that the following extensions are enabled in your PHP:
 "# mobile_store" 
 "# mobile_store" 
 "# mobile_store" 
+"# jjj" 
+"# jjj" 
