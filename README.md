@@ -64,3 +64,4 @@ Additionally, make sure that the following extensions are enabled in your PHP:
 "# Mobile-store" 
 "# Mobile-store" 
 "# mobile_store" 
+"# mobile_store" 
